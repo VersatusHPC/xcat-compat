@@ -1,0 +1,9 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_install:
+	install -d $(CURDIR)/debian/xcat-compat/opt/xcat/share/xcat/netboot/ubuntu/initrd
+	install -m 644 share/xcat/netboot/ubuntu/initrd/*.gz \
+		$(CURDIR)/debian/xcat-compat/opt/xcat/share/xcat/netboot/ubuntu/initrd/

@@ -1,0 +1,19 @@
+Source: xcat-compat
+Section: admin
+Priority: optional
+Maintainer: VersatusHPC <xcat@versatushpc.com.br>
+Build-Depends: debhelper (>= 9)
+Standards-Version: 3.9.6
+
+Package: xcat-compat
+Architecture: all
+Description: Compatibility files for provisioning older platforms with xCAT
+ Optional xCAT package containing netboot initrd files for legacy Ubuntu
+ ppc64el provisioning (14.04.x and 16.04.0-16.04.1).
+ .
+ These Ubuntu versions shipped server ISOs with a ppc64el initrd that
+ could not PXE boot. This package provides the netboot-capable initrd
+ files extracted from Canonical's official mini.iso images.
+ .
+ Install this package only if you need to provision Ubuntu 14.04 or
+ 16.04.0-16.04.1 on ppc64el (POWER8+) systems via xCAT.
